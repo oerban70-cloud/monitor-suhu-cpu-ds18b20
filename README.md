@@ -9,6 +9,8 @@ menyimpan pekerjaanmu sebelum komputer mati mendadak.
 
 Video penjelasan (60 detik): https://www.youtube.com/shorts/jp8ChuQYnx8
 
+Video fakta terkait — 3 Fakta DS18B20, Sensor Suhu yang Akurat Setengah Derajat! (60 detik): https://youtube.com/shorts/UrfFg5DF7oY
+
 ## Peringatan jujur: yang diukur suhu heatsink, bukan suhu inti CPU
 
 Sensor DS18B20 di sini menempel di HEATSINK, bukan di dalam chip CPU —
